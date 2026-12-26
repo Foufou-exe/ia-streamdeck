@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/Foufou-exe/ia-streamdeck/compare/v1.0.2...v1.0.3) (2026-12-26)
+
+
+### Corrections
+
+* **deps:** bump ws from 8.23.0 to 8.23.4 in /plugin ([8202ce2](https://github.com/Foufou-exe/ia-streamdeck/commit/8202ce29a5e811ff2479d75a26dbed9022de23a4))
+* **deps:** bump ws from 8.23.0 to 8.23.4 in /plugin ([#19](https://github.com/Foufou-exe/ia-streamdeck/issues/19)) ([6bcdc80](https://github.com/Foufou-exe/ia-streamdeck/commit/6bcdc8029a3981ae678c96b1ccb28c2a76e9613f))
+
 ## [1.0.2](https://github.com/Foufou-exe/ia-streamdeck/compare/v1.0.1...v1.0.2) (2026-12-01)
 
 
